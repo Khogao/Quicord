@@ -390,3 +390,7 @@ Nếu Quicord hữu ích, hãy cho 1 star ⭐ để support project!
 ---
 
 **Made with ❤️ in Vietnam 🇻🇳**
+
+---
+## Kho liên quan đã gộp (15/12/2026)
+- `legacy-qsm-ocr/` — bản fork QSM-OCR v3.0 (gộp từ `Khogao/QSM-OCR`, đã archive).
